@@ -214,7 +214,7 @@ When `--output-dir` is set explicitly, it must be a directory that does not exis
 
 ## 6. Citation
 
-If you use this code, please cite:
+If you use our work or code, please cite:
 
 ```bibtex
 @article{SPARC,
