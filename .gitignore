@@ -1,0 +1,45 @@
+# Python environments and caches
+/.venv/
+/__pycache__/
+**/__pycache__/
+*.py[cod]
+/.cache/
+/.pytest_cache/
+/.mypy_cache/
+/.ruff_cache/
+/.repro_test/
+
+# IDE and editor state
+/.idea/
+/.vscode/
+*.swp
+*~
+
+# Raw datasets (retain provenance documents only)
+/data/**
+!/data/README.md
+
+# Generated datasets
+/generate_data/
+*.h5ad
+
+# Preprocessing caches
+/cache_preprocessed/
+/cache_preprocessed_new/
+
+# Runtime-only logs, databases, and trial workspaces
+/logs/
+/batch_tuning_log.txt
+/temp_configs/
+/temp_configs_hbc/
+/temp_configs_v1_mouse/
+/temp_run/
+/temp_run_hbc/
+/temp_run_v1_mouse/
+/*.db
+
+# Runtime experiment outputs. Compact publication tables live in /results.
+/result/
+
+# Publication results and reference tables under /results are intentionally
+# not ignored.
